@@ -1,0 +1,33 @@
+# Sources de veille — à compléter librement
+# langue : fr | en · domaine : dev | auto | les deux
+
+- nom: Hacker News (front page, 100 points et plus)
+  url: https://hnrss.org/frontpage?points=100
+  langue: en
+  domaine: dev
+
+- nom: dev.to
+  url: https://dev.to/feed
+  langue: en
+  domaine: dev
+
+- nom: Journal du Hacker
+  url: https://www.journalduhacker.net/rss
+  langue: fr
+  domaine: dev
+
+- nom: LinuxFr.org
+  url: https://linuxfr.org/news.atom
+  langue: fr
+  domaine: dev
+
+- nom: Developpez.com
+  url: https://www.developpez.com/index/rss
+  langue: fr
+  domaine: dev
+
+# À ajouter : releases GitHub (https://github.com/PROPRIETAIRE/DEPOT/releases.atom),
+# blogs d'éditeurs d'automatisation, chaînes YouTube
+# (https://www.youtube.com/feeds/videos.xml?channel_id=ID), newsletters.
+
+# Reddit retiré : il bloque la lecture (essai du 13/12/2026).
