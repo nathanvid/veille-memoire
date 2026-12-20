@@ -40,6 +40,7 @@ Les levées de fonds et actus financières vont **seulement** dans Investissemen
 ## 2. Collecter (un seul message, tous les appels en parallèle)
 - Pour chaque source de `sources.yaml`, outil de lecture web avec la consigne :
   « Liste les éléments publiés ces dernières 36 h : titre | URL | date | une phrase de résumé ».
+  Si la source a sa propre `consigne`, utilise-la. Pour Trendshift et Star History, ne garde qu'un dépôt utile au profil, pas le classement entier.
 - Source en échec : `date | source` dans `memoire/sources-en-erreur.log`, et continue.
 
 ## 3. Filtrer

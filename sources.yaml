@@ -1,33 +1,124 @@
 # Sources de veille — à compléter librement
-# langue : fr | en · domaine : dev | auto | les deux
+# langue : fr | en · themes : agentique | automatisation | dev | securite | growth | investissement
+# type : flux (RSS/Atom) | page (page web à lire, pas de flux)
+# Testées le 20/12/2026 sauf mention contraire.
 
+# --- Généralistes ---
 - nom: Hacker News (front page, 100 points et plus)
   url: https://hnrss.org/frontpage?points=100
   langue: en
-  domaine: dev
+  themes: [agentique, dev, securite]
 
 - nom: dev.to
   url: https://dev.to/feed
   langue: en
-  domaine: dev
+  themes: [dev]
+  note: renvoie une copie figée du 16/12 depuis le 19/12
 
 - nom: Journal du Hacker
   url: https://www.journalduhacker.net/rss
   langue: fr
-  domaine: dev
+  themes: [dev]
 
 - nom: LinuxFr.org
   url: https://linuxfr.org/news.atom
   langue: fr
-  domaine: dev
+  themes: [dev, securite]
 
 - nom: Developpez.com
   url: https://www.developpez.com/index/rss
   langue: fr
-  domaine: dev
+  themes: [dev, agentique]
 
-# À ajouter : releases GitHub (https://github.com/PROPRIETAIRE/DEPOT/releases.atom),
-# blogs d'éditeurs d'automatisation, chaînes YouTube
-# (https://www.youtube.com/feeds/videos.xml?channel_id=ID), newsletters.
+# --- Agentique & IA ---
+- nom: Simon Willison
+  url: https://simonwillison.net/atom/everything/
+  langue: en
+  themes: [agentique]
+
+- nom: Latent Space
+  url: https://www.latent.space/feed
+  langue: en
+  themes: [agentique]
+
+- nom: Anthropic News
+  url: https://www.anthropic.com/news
+  type: page
+  langue: en
+  themes: [agentique]
+
+- nom: OpenAI News
+  url: https://openai.com/news/rss.xml
+  langue: en
+  themes: [agentique]
+
+- nom: Hugging Face Blog
+  url: https://huggingface.co/blog/feed.xml
+  langue: en
+  themes: [agentique]
+
+- nom: Google AI
+  url: https://blog.google/technology/ai/rss/
+  langue: en
+  themes: [agentique]
+
+- nom: Google Gemini
+  url: https://blog.google/products/gemini/rss/
+  langue: en
+  themes: [agentique]
+
+# --- Automatisation ---
+- nom: n8n release notes
+  url: https://docs.n8n.io/release-notes/
+  type: page
+  langue: en
+  themes: [automatisation]
+  note: le flux GitHub des releases est bloqué pour l'outil de lecture
+
+- nom: Zapier Blog
+  url: https://zapier.com/blog/feeds/latest/
+  langue: en
+  themes: [automatisation]
+
+- nom: Make Blog
+  url: https://www.make.com/en/blog
+  type: page
+  langue: en
+  themes: [automatisation]
+  note: pas de flux ni de dates ; ne retenir que les billets absents de vus.txt
+
+# --- Dev & self-hosting ---
+- nom: Supabase Changelog
+  url: https://supabase.com/changelog-rss.xml
+  langue: en
+  themes: [dev]
+  note: flux indiqué par la page changelog, pas encore lu directement
+
+- nom: Real Python
+  url: https://realpython.com/atom.xml
+  langue: en
+  themes: [dev]
+
+- nom: selfh.st (Self-Host Weekly)
+  url: https://selfh.st/rss/
+  langue: en
+  themes: [dev]
+
+- nom: Trendshift (repos GitHub tendance du jour)
+  url: https://trendshift.io/
+  type: page
+  langue: en
+  themes: [dev, agentique]
+  consigne: « Liste les dépôts tendance du jour : nom | URL GitHub | description »
+
+- nom: Star History (croissance hebdo des étoiles)
+  url: https://www.star-history.com/
+  type: page
+  langue: en
+  themes: [dev, agentique]
+  consigne: « Liste le classement hebdomadaire : nom | URL GitHub | étoiles gagnées »
+
+# --- Growth & marchés / Investissement : à définir ---
 
 # Reddit retiré : il bloque la lecture (essai du 13/12/2026).
+# YouTube : pas encore branché (lecture bloquée depuis le cloud).
