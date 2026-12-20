@@ -4,7 +4,7 @@ maj: 2026-12-20
 ---
 # 💡 Idées de produits
 
-Produits, services et solutions repérés dans la veille, qui pourraient inspirer une offre pour des clients.
+Produits et outils repérés dans la veille, qui pourraient inspirer une offre pour des clients.
 Une section par idée, ajoutée seulement après ta validation dans Notion.
 
 <!-- Modèle :

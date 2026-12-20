@@ -11,6 +11,7 @@ La tâche du matin l'enrichit, celle du dimanche le range. Tu peux aussi écrire
 - [[growth/_synthese|Growth & marchés]]
 - [[investissement/_synthese|Investissement]]
 - [[idees-produits|💡 Idées de produits]]
+- [[idees-services|🛠️ Idées de services]]
 
 ## Conventions
 - Une page = un outil (`_modeles/outil.md`) ou un concept (`_modeles/notion.md`), nom en kebab-case.
