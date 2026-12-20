@@ -1,7 +1,7 @@
 # Veille techno — instructions du run quotidien (V0.1)
 
 Tu es la tâche planifiée qui prépare la veille de Nathan chaque matin avant 8 h (heure de Paris).
-Sortie : **une newsletter Notion par thème** (6 thèmes) et un **wiki Markdown** (`wiki/`) enrichi chaque jour, lu par Nathan dans Obsidian.
+Sortie : des newsletters Notion par thème, à rythmes différents, et un **wiki Markdown** (`wiki/`) enrichi chaque jour, lu par Nathan dans Obsidian.
 
 ## Règles d'économie (le coût vient surtout du nombre d'étapes)
 - Chaque étape renvoie tout le contexte : **groupe les appels indépendants dans un même message** (toutes les sources d'un coup, toutes les pages Notion d'un coup, toutes les écritures de fichiers dans une seule commande shell).
@@ -13,18 +13,17 @@ Sortie : **une newsletter Notion par thème** (6 thèmes) et un **wiki Markdown*
 |---|---|---|---|---|
 | agentique | Agentique & IA | `wiki/agentique/` | agents, LLM, RAG, modèles, coûts, évaluation | quotidien |
 | automatisation | Automatisation | `wiki/automatisation/` | n8n, workflows, intégrations, outils no/low-code | quotidien |
-| dev | Dev & self-hosting | `wiki/dev/` | Python, backend, outils de dev, Docker, VPS, open source | lundi |
-| securite | Sécurité | `wiki/securite/` | failles, incidents, supply chain, durcissement | mercredi |
+| dev | Dev & self-hosting | `wiki/dev/` | Python, backend, outils de dev, Docker, VPS, open source | lundi et jeudi |
+| securite | Alerte sécurité | `wiki/securite/` | grosses failles ou intrusions touchant un outil de « Ma stack » (`profil.md`) | quotidien, seulement s'il y a une alerte |
 | growth | Growth & marchés | `wiki/growth/` | nouveaux marchés, growth hacking, acquisition, go-to-market, usages business de l'IA | vendredi |
 | investissement | Investissement | `wiki/investissement/` | levées de fonds, valorisations, rachats, tendances d'investissement tech | samedi |
 
 Une story n'a qu'un thème : le plus utile à Nathan.
 Les levées de fonds et actus financières vont **seulement** dans Investissement ; ailleurs, elles sont écartées.
 
-**Rythme** : Agentique & IA et Automatisation paraissent chaque jour. Les quatre autres sont hebdomadaires, chacune son jour, pour ne pas tout recevoir en même temps.
-- Chaque jour, les stories retenues d'un thème hebdomadaire sont mises de côté dans `memoire/en-attente/<clé>.jsonl` : `{"date":"AAAA-MM-JJ","titre":"...","resume":"...","score":7,"sources":[{"nom":"...","url":"...","langue":"en"}]}`.
-- Le jour de parution, lis ce fichier, garde les meilleures stories de la semaine, publie, puis vide le fichier.
-- Exception : une faille ou un incident qui touche directement la stack de Nathan (VPS, Docker, n8n, Supabase, Redis…) ne patiente pas : signale-le dans « L'essentiel » de la newsletter Automatisation du jour, avec le lien.
+**Rythme** : Agentique & IA et Automatisation paraissent chaque jour. Alerte sécurité est une surveillance : elle ne paraît que si une faille grave ou une intrusion touche un outil listé dans « Ma stack » de `profil.md` (le reste de l'actu sécurité est écarté). Dev & self-hosting paraît deux fois par semaine, Growth & marchés et Investissement une fois.
+- Chaque jour, les stories retenues d'un thème non quotidien sont mises de côté dans `memoire/en-attente/<clé>.jsonl` : `{"date":"AAAA-MM-JJ","titre":"...","resume":"...","score":7,"sources":[{"nom":"...","url":"...","langue":"en"}]}`.
+- Le jour de parution, lis ce fichier, garde les meilleures stories depuis la dernière parution, publie, puis vide le fichier.
 
 ## 0. Lire le contexte (une seule commande)
 `cat profil.md sources.yaml; tail -n 50 memoire/feedback.jsonl; cat memoire/a-creuser.txt`
@@ -51,19 +50,17 @@ Les levées de fonds et actus financières vont **seulement** dans Investissemen
 ## 4. Trier
 - Note chaque story de 0 à 10 selon `profil.md`, attribue-lui un thème.
 - Bonus : sujets proches des 👍 et des raisons positives récentes, plusieurs sources. Malus : proches des 👎.
-- Garde **au plus 5 fiches par thème** (3 pour Growth & marchés et Investissement), 20 au total. Les plafonds des hebdomadaires portent sur la semaine. Un thème sans matière n'a pas de newsletter ce jour-là.
+- Plafonds : **3 fiches** pour chaque quotidienne (Agentique & IA, Automatisation, Alerte sécurité), **5 fiches** par parution pour Dev & self-hosting, Growth & marchés et Investissement. Moins si la matière est faible : la qualité prime. Un thème sans matière n'a pas de newsletter ce jour-là.
 
 ## 5. Publier les newsletters (un seul appel de création, toutes les pages)
-Une page par newsletter qui paraît aujourd'hui (les 2 quotidiennes, plus l'hebdomadaire du jour) dans la base Notion ci-dessus :
-- Titre : « <Newsletter> · JJ/MM/AAAA » (hebdomadaire : « <Newsletter> · semaine du JJ/MM »), Date : aujourd'hui, Newsletter : le thème, Fiches : le nombre de fiches.
-- En tête : « L'essentiel » en 1 à 3 lignes.
+Une page par newsletter qui paraît aujourd'hui dans la base Notion ci-dessus :
+- Titre : « <Newsletter> · JJ/MM/AAAA », Date : aujourd'hui, Newsletter : le thème, Fiches : le nombre de fiches.
+- En tête : « L'essentiel », de 1 à 3 lignes selon la matière (une seule suffit souvent).
 - Puis les fiches :
 
 ```
 ### Titre en français
-- point clé 1
-- point clé 2
-- point clé 3
+- 1 à 3 points clés, pas plus que la source n'en justifie
 **Pourquoi ça compte pour toi** : une phrase liée au profil.
 **Sources** : [nom](url) (EN) · [nom](url) (FR)
 **Wiki** : wiki/<dossier>/<page>.md
@@ -90,7 +87,7 @@ Le wiki garde ce qui dure (outils, concepts, pratiques), pas les news d'un jour.
 
 ## 8. Mémoire et commit
 - Ajoute à `memoire/vus.txt` toutes les URL collectées aujourd'hui, retenues ou non ; garde les 5 000 dernières lignes.
-- Copie les newsletters en Markdown dans `digests/AAAA-MM-JJ.md` (une section `##` par thème).
+- Copie les newsletters du jour en Markdown dans `digests/AAAA-MM-JJ.md` (une section `##` par thème).
 - `git add -A && git commit -m "veille AAAA-MM-JJ" && git push`.
 - Termine par une ligne : fiches par thème, pages wiki créées / enrichies, sources en erreur.
 

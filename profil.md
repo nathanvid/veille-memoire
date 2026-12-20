@@ -13,6 +13,10 @@ Points forts : Python, IA générative, automatisation, backend.
 5. Growth et marchés : nouveaux marchés, growth hacking, acquisition, go-to-market, nouveaux usages business de l'IA
 6. Tutos vidéo de qualité (longs formats acceptés)
 
+## Ma stack (surveillée par l'Alerte sécurité)
+- VPS Linux, Docker, n8n, Supabase, Redis, GitHub, Notion, OpenRouter, Claude
+- _À compléter : ajoute ici tout outil que tu utilises._
+
 ## Ce que je connais déjà (inutile de me l'expliquer)
 - Bases du ML / DL, PyTorch, Docker, CI/CD, n8n, Supabase, OpenRouter et les outils que j'utilise au quotidien
 - Mais je veux les **nouveautés** de ces outils (ex. Supabase V3, que je connais mal)
