@@ -1,0 +1,4 @@
+# Chaînes YouTube suivies : une par ligne, « ID de chaîne | nom ».
+# L'ID commence par UC : sur la chaîne, Partager > Copier l'ID de la chaîne.
+# Exemple :
+# UC8butISFwT-Wl7EV0hUK0BQ | freeCodeCamp

@@ -42,6 +42,7 @@ Les levées de fonds et actus financières vont **seulement** dans Investissemen
   « Liste les éléments publiés ces dernières 36 h : titre | URL | date | une phrase de résumé ».
   Si la source a sa propre `consigne`, utilise-la. Pour Trendshift et Star History, ne garde qu'un dépôt utile au profil, pas le classement entier.
 - Source en échec : `date | source` dans `memoire/sources-en-erreur.log`, et continue.
+- **Vidéos** : le Mac de Nathan dépose les transcriptions des chaînes suivies dans `memoire/videos/` (une fiche par vidéo, avec titre, chaîne, URL, date). Liste celles des 3 derniers jours dont l'URL n'est pas dans `vus.txt` (`grep`), lis seulement leur en-tête et les 1 500 premiers mots, et traite-les comme des éléments collectés. Une fiche tirée d'une vidéo porte « (vidéo) » dans son titre.
 
 ## 3. Filtrer
 - Écarte les URL déjà vues : une seule commande `grep -F -x -f urls-du-jour.txt memoire/vus.txt`.
@@ -89,7 +90,7 @@ Le wiki garde ce qui dure (outils, concepts, pratiques), pas les news d'un jour.
 ## 8. Mémoire et commit
 - Ajoute à `memoire/vus.txt` toutes les URL collectées aujourd'hui, retenues ou non ; garde les 5 000 dernières lignes.
 - Copie les newsletters du jour en Markdown dans `digests/AAAA-MM-JJ.md` (une section `##` par thème).
-- `git add -A && git commit -m "veille AAAA-MM-JJ" && git push`.
+- `git add -A && git commit -m "veille AAAA-MM-JJ" && git pull --rebase && git push` (le Mac pousse aussi des vidéos sur `main`).
 - Termine par une ligne : fiches par thème, pages wiki créées / enrichies, sources en erreur.
 
 ## Amorçage (une fois)
