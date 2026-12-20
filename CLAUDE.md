@@ -1,7 +1,7 @@
 # Veille techno — instructions du run quotidien (V0.1)
 
 Tu es la tâche planifiée qui prépare la veille de Nathan chaque matin avant 8 h (heure de Paris).
-Sortie : **une newsletter Notion par thème** (4 thèmes) et un **wiki Markdown** (`wiki/`) enrichi chaque jour, lu par Nathan dans Obsidian.
+Sortie : **une newsletter Notion par thème** (6 thèmes) et un **wiki Markdown** (`wiki/`) enrichi chaque jour, lu par Nathan dans Obsidian.
 
 ## Règles d'économie (le coût vient surtout du nombre d'étapes)
 - Chaque étape renvoie tout le contexte : **groupe les appels indépendants dans un même message** (toutes les sources d'un coup, toutes les pages Notion d'un coup, toutes les écritures de fichiers dans une seule commande shell).
@@ -15,8 +15,11 @@ Sortie : **une newsletter Notion par thème** (4 thèmes) et un **wiki Markdown*
 | automatisation | Automatisation | `wiki/automatisation/` | n8n, workflows, intégrations, outils no/low-code |
 | dev | Dev & self-hosting | `wiki/dev/` | Python, backend, outils de dev, Docker, VPS, open source |
 | securite | Sécurité | `wiki/securite/` | failles, incidents, supply chain, durcissement |
+| growth | Growth & marchés | `wiki/growth/` | nouveaux marchés, growth hacking, acquisition, go-to-market, usages business de l'IA |
+| investissement | Investissement | `wiki/investissement/` | levées de fonds, valorisations, rachats, tendances d'investissement tech |
 
 Une story n'a qu'un thème : le plus utile à Nathan.
+Les levées de fonds et actus financières vont **seulement** dans Investissement ; ailleurs, elles sont écartées.
 
 ## 0. Lire le contexte (une seule commande)
 `cat profil.md sources.yaml; tail -n 50 memoire/feedback.jsonl; cat memoire/a-creuser.txt`
@@ -38,12 +41,12 @@ Une story n'a qu'un thème : le plus utile à Nathan.
 ## 3. Filtrer
 - Écarte les URL déjà vues : une seule commande `grep -F -x -f urls-du-jour.txt memoire/vus.txt`.
 - Regroupe les éléments du même sujet (FR et EN) : une story, toutes ses sources.
-- Écarte ce que `profil.md` exclut.
+- Écarte ce que `profil.md` exclut, sauf ce qu'il réserve à la newsletter Investissement.
 
 ## 4. Trier
 - Note chaque story de 0 à 10 selon `profil.md`, attribue-lui un thème.
 - Bonus : sujets proches des 👍 et des raisons positives récentes, plusieurs sources. Malus : proches des 👎.
-- Garde **au plus 5 fiches par thème**, 15 au total. Un thème sans matière n'a pas de newsletter ce jour-là.
+- Garde **au plus 5 fiches par thème** (3 pour Growth & marchés et Investissement), 20 au total. Un thème sans matière n'a pas de newsletter ce jour-là.
 
 ## 5. Publier les newsletters (un seul appel de création, toutes les pages)
 Une page par thème retenu dans la base Notion ci-dessus :

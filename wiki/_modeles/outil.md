@@ -1,6 +1,6 @@
 ---
 type: outil
-domaine: agentique | automatisation | dev | securite
+domaine: agentique | automatisation | dev | securite | growth | investissement
 statut: à explorer
 tags: []
 site:

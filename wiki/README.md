@@ -8,6 +8,8 @@ La tâche du matin l'enrichit, celle du dimanche le range. Tu peux aussi écrire
 - [[automatisation/_synthese|Automatisation]]
 - [[dev/_synthese|Dev & self-hosting]]
 - [[securite/_synthese|Sécurité]]
+- [[growth/_synthese|Growth & marchés]]
+- [[investissement/_synthese|Investissement]]
 
 ## Conventions
 - Une page = un outil (`_modeles/outil.md`) ou un concept (`_modeles/notion.md`), nom en kebab-case.

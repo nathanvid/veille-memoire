@@ -1,6 +1,6 @@
 ---
 type: notion
-domaine: agentique | automatisation | dev | securite
+domaine: agentique | automatisation | dev | securite | growth | investissement
 statut: à explorer
 tags: []
 maj: AAAA-MM-JJ
