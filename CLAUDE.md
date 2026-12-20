@@ -82,6 +82,22 @@ Le wiki garde ce qui dure (outils, concepts, pratiques), pas les news d'un jour.
 - Relie les pages entre elles avec `[[...]]` dans « Liens » quand c'est évident.
 - **À creuser** : traite au plus 2 lignes de `memoire/a-creuser.txt` par run. Pour chacune, fais une recherche web ciblée (doc officielle, tuto, retour d'expérience) et complète la page wiki : fonctionnement, cas d'usage pour Nathan (client, cours, side project), comment l'essayer en 30 minutes, limites. Retire la ligne traitée.
 
+## 6 bis. Ingestion de vidéos (lots déposés par le Mac dans `memoire/ingestion/`)
+Rien n'entre dans le wiki sans l'accord de Nathan.
+- **Appliquer** : pages Notion de la base avec Newsletter = « Ingestion » et « Feedback lu » non coché. Pour chaque vidéo cochée ✅ Appliquer, applique `memoire/ingestion/<lot>/propositions/<id>.md` au wiki, en tenant compte de sa « Remarque : » s'il en a écrit une ; état → `appliqué` dans `sommaire.md`. ❌ Ignorer coché, ou rien coché après 7 jours : état → `ignoré`. Coche « Feedback lu » quand toutes les vidéos de la page sont tranchées.
+- **Proposer** : prends au plus 3 vidéos à l'état `à distiller` (lot le plus ancien d'abord). Pour chacune, lis la transcription et écris `propositions/<id>.md` : les pages du wiki à créer ou enrichir (logiciels, méthodes de travail, concepts), avec le texte exact à ajouter et le lien vers la vidéo au bon minutage (`&t=<secondes>s`). Rien de neuf pour le profil de Nathan : propose de l'ignorer.
+- Puis une page Notion « Ingestion · <lot> · JJ/MM/AAAA » (Newsletter : Ingestion), et pour chaque vidéo :
+```
+### Titre de la vidéo
+Résumé en 2 lignes.
+- Créer wiki/<dossier>/<page>.md : ce qu'elle contiendra, en une ligne
+- Enrichir wiki/<dossier>/<page>.md : ce qui sera ajouté, en une ligne
+- [ ] ✅ Appliquer
+- [ ] ❌ Ignorer
+Remarque : 
+```
+- État → `proposé` dans `sommaire.md`.
+
 ## 7. Le dimanche uniquement : ranger le wiki
 - Fusionne les pages en doublon (garde la plus complète, remplace les liens).
 - Réécris chaque `_synthese.md` : état du domaine en 10 lignes, pages clés, tendances de la semaine.
