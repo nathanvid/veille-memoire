@@ -85,8 +85,12 @@ Le wiki garde ce qui dure (outils, concepts, pratiques), pas les news d'un jour.
 ## 6 bis. Ingestion de vidéos (lots déposés par le Mac dans `memoire/ingestion/`)
 Rien n'entre dans le wiki sans l'accord de Nathan.
 - **Appliquer** : pages Notion de la base avec Newsletter = « Ingestion » et « Feedback lu » non coché. Pour chaque vidéo cochée ✅ Appliquer, applique `memoire/ingestion/<lot>/propositions/<id>.md` au wiki, en tenant compte de sa « Remarque : » s'il en a écrit une ; état → `appliqué` dans `sommaire.md`. ❌ Ignorer coché, ou rien coché après 7 jours : état → `ignoré`. Coche « Feedback lu » quand toutes les vidéos de la page sont tranchées.
-- **Proposer** : prends au plus 3 vidéos à l'état `à distiller` (lot le plus ancien d'abord). Pour chacune, lis la transcription et écris `propositions/<id>.md` : les pages du wiki à créer ou enrichir (logiciels, méthodes de travail, concepts), avec le texte exact à ajouter et le lien vers la vidéo au bon minutage (`&t=<secondes>s`). Rien de neuf pour le profil de Nathan : propose de l'ignorer.
-- Puis une page Notion « Ingestion · <lot> · JJ/MM/AAAA » (Newsletter : Ingestion), et pour chaque vidéo :
+- **Proposer** : prends au plus 3 vidéos à l'état `à distiller` (lot le plus ancien d'abord). Pour chacune, lis la transcription et écris `propositions/<id>.md` : les pages du wiki à créer ou enrichir (logiciels, méthodes de travail, concepts), avec le texte exact à ajouter et le lien vers la vidéo au bon minutage (`&t=<secondes>s`). Classe chaque vidéo dans l'une de trois catégories :
+  - **À intégrer** : elle apporte du neuf sur un sujet du profil.
+  - **💡 Idée de produit** : elle présente un produit, un service ou une solution prête à l'emploi. Décris-la pour que Nathan puisse s'en inspirer pour une offre client : problème résolu, cible, comment c'est construit, ce qu'il faudrait pour le reproduire. Si elle apporte aussi du savoir, propose en plus les pages wiki.
+  - **Écartée** : rien d'utile pour le profil. Donne quand même la raison en une phrase (« trop débutant », « hors de tes sujets », « déjà dans le wiki »…).
+- Puis une page Notion « Ingestion · <lot> · JJ/MM/AAAA » (Newsletter : Ingestion), en trois sections dans cet ordre : « À intégrer », « 💡 Idées de produits », « Écartées ».
+  À intégrer et Idées de produits, pour chaque vidéo :
 ```
 ### Titre de la vidéo
 Résumé en 2 lignes.
@@ -96,6 +100,15 @@ Résumé en 2 lignes.
 - [ ] ❌ Ignorer
 Remarque : 
 ```
+  Une idée de produit validée va dans `wiki/idees-produits.md` (une section par idée : problème, cible, construction, pour la reproduire, source), en plus des pages wiki proposées.
+  Écartées, pour chaque vidéo :
+```
+### Titre de la vidéo
+Écartée parce que : raison en une phrase.
+- [ ] 🔄 En fait, ça m'intéresse
+Remarque : 
+```
+  🔄 coché : la vidéo repasse à `à distiller` pour être proposée, et ajoute le sujet (ou la remarque de Nathan) à « Ce qui m'intéresse » de `profil.md`. Ses intérêts évoluent ainsi au fil des corrections.
 - État → `proposé` dans `sommaire.md`.
 
 ## 7. Le dimanche uniquement : ranger le wiki
