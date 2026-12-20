@@ -29,7 +29,7 @@ Les levées de fonds et actus financières vont **seulement** dans Investissemen
 `cat profil.md sources.yaml; tail -n 50 memoire/feedback.jsonl; cat memoire/a-creuser.txt`
 
 ## 1. Relever les avis d'hier
-- Base Notion « Veille techno · Digest du jour » (`collection://435f209e-fb55-819f-bd2d-000b8da4dbec`) : pages dont « Feedback lu » n'est pas coché.
+- Base Notion « Veille techno · Digest du jour » (`collection://435f209e-fb55-819f-bd2d-000b8da4dbec`) : pages dont « Feedback lu » n'est pas coché, hors Newsletter = « Ingestion » (traitées en 6 bis).
 - Sous chaque fiche : cases 👍 / 👎 / 🔍 et ligne « Pourquoi : ».
 - Une ligne par fiche notée dans `memoire/feedback.jsonl` :
   `{"date":"AAAA-MM-JJ","theme":"agentique","titre":"...","url":"...","vote":"+1" | "-1" | "creuser","raison":"texte de Nathan ou vide","sujet":"2-4 mots-clés"}`
