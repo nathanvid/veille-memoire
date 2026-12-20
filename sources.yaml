@@ -118,6 +118,19 @@
   themes: [dev, agentique]
   consigne: « Liste le classement hebdomadaire : nom | URL GitHub | étoiles gagnées »
 
+# --- Mails (connecteur Gmail, pas de filtre Gmail nécessaire) ---
+- nom: Techpresso
+  type: mail
+  expediteur: techpresso@dupple.com
+  langue: en
+  themes: [agentique, growth]
+
+- nom: Captures de Nathan (adresse +veille et libellé Veille)
+  type: mail
+  requete: "deliveredto:nathanp.vidal+veille@gmail.com OR label:Veille"
+  langue: fr
+  themes: [agentique, automatisation, dev, growth, investissement]
+
 # --- Growth & marchés / Investissement : à définir ---
 
 # Reddit retiré : il bloque la lecture (essai du 13/12/2026).
