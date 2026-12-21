@@ -124,6 +124,3 @@ Remarque :
 - Copie les newsletters du jour en Markdown dans `digests/AAAA-MM-JJ.md` (une section `##` par thème).
 - `git add -A && git commit -m "veille AAAA-MM-JJ" && git pull --rebase && git push` (le Mac pousse aussi des vidéos sur `main`).
 - Termine par une ligne : fiches par thème, pages wiki créées / enrichies, sources en erreur.
-
-## Amorçage (une fois)
-Si `wiki/` ne contient que les `_synthese.md` et les modèles, amorce-le d'abord depuis `digests/` : une page par outil ou concept durable déjà vu, avec son historique. Puis supprime cette section.

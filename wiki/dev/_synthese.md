@@ -1,6 +1,6 @@
 ---
 domaine: dev
-maj: 2026-12-20
+maj: 2026-12-21
 ---
 # Dev & self-hosting
 
@@ -8,3 +8,7 @@ maj: 2026-12-20
 _Réécrit chaque dimanche par la tâche de veille._
 
 ## Pages
+- [[fadacore]]
+- [[luxir]]
+- [[orca]]
+- [[typescript]]
