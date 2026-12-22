@@ -1,6 +1,6 @@
 ---
 domaine: agentique
-maj: 2026-12-21
+maj: 2026-12-22
 ---
 # Agentique & IA
 
@@ -9,9 +9,12 @@ _Réécrit chaque dimanche par la tâche de veille._
 
 ## Pages
 - [[agents-de-code]]
+- [[agents-proactifs]]
 - [[agents-vocaux-temps-reel]]
+- [[claude]]
 - [[context-mode]]
 - [[cout-des-agents]]
+- [[derive-des-agents]]
 - [[evaluation-des-agents]]
 - [[gemini]]
 - [[hindsight]]

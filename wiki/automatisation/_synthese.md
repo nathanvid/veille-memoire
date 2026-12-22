@@ -1,6 +1,6 @@
 ---
 domaine: automatisation
-maj: 2026-12-21
+maj: 2026-12-22
 ---
 # Automatisation
 
@@ -8,6 +8,8 @@ maj: 2026-12-21
 _Réécrit chaque dimanche par la tâche de veille._
 
 ## Pages
+- [[automationbench]]
+- [[collecte-google]]
 - [[gouvernance-agents]]
 - [[make]]
 - [[n8n]]
