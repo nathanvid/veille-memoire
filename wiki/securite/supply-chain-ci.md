@@ -3,7 +3,7 @@ type: notion
 domaine: securite
 statut: à explorer
 tags: [ci, github, redis]
-maj: 2026-12-20
+maj: 2026-12-23
 ---
 # Attaques de la chaîne CI / supply chain
 
@@ -11,6 +11,7 @@ maj: 2026-12-20
 L'attaquant passe par un poste ou un jeton de développeur, puis par la CI, pour pousser du code ou voler des secrets.
 
 ## Ce qu'il faut retenir
+- Une pull request de fork peut exécuter du code sans être fusionnée : pas de secret dans ces jobs (`workflow_run` compris), approbation des builds de forks, commande de build fixée dans les réglages Vercel ou Netlify.
 - Un jeton GitHub volé et un pipeline de publication sans revue suffisent.
 - Des workflows CI malveillants servent à extraire les secrets.
 
@@ -22,9 +23,11 @@ L'attaquant passe par un poste ou un jeton de développeur, puis par la CI, pour
 Cas d'école à dérouler étape par étape, puis vérifier ses propres dépôts.
 
 ## Liens
+- [[isolation-conteneurs]]
 - [[contabo]]
 
 ## Historique
+- 2026-12-23 : des pull requests de forks exécutent du code dans la CI de neuf projets, dont Gemini CLI et Supabase, sans impact client pour ce dernier ([CSO Online](https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html), [StepSecurity](https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack), [Supabase](https://supabase.com/changelog/design-system-fork-pr-vercel-preview))
 - 2026-12-20 : post-mortem 1Password ([The Register](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662))
 - 2026-12-19 : Redis, clé de signature APT exposée ([KnoxCall](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)) 👍
 - 2026-12-17 : Redis confirme une intrusion ([Redis](https://redis.io/blog/security-incident-redis-development-systems-122026/)) 👍

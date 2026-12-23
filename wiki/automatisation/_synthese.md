@@ -1,6 +1,6 @@
 ---
 domaine: automatisation
-maj: 2026-12-22
+maj: 2026-12-23
 ---
 # Automatisation
 
@@ -13,3 +13,4 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[gouvernance-agents]]
 - [[make]]
 - [[n8n]]
+- [[zapier]]

@@ -1,6 +1,6 @@
 ---
 domaine: securite
-maj: 2026-12-21
+maj: 2026-12-23
 ---
 # Alerte sécurité
 
@@ -9,4 +9,5 @@ _Réécrit chaque dimanche par la tâche de veille._
 
 ## Pages
 - [[contabo]]
+- [[isolation-conteneurs]]
 - [[supply-chain-ci]]
