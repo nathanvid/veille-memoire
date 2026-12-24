@@ -3,7 +3,7 @@ type: notion
 domaine: securite
 statut: à explorer
 tags: [linux, docker, noyau]
-maj: 2026-12-23
+maj: 2026-12-24
 ---
 # Isolation des conteneurs et failles du noyau
 
@@ -24,9 +24,11 @@ Les conteneurs partagent le noyau de l'hôte : une faille du noyau peut traverse
 Comparer machine virtuelle et conteneur à partir de cette faille : qui partage le noyau avec qui ?
 
 ## Liens
+- [[bac-a-sable-agents]]
 - [[supply-chain-ci]]
 - [[contabo]]
 
 ## Historique
+- 2026-12-24 : deux façons de ne plus partager directement le noyau de l'hôte, Firecracker et gVisor ([E2B](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes))
 - 2026-12-23 : Dirty Wrap utilisée contre Compiler Explorer, Ubuntu sans correctif ([post-mortem](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593), [Ubuntu](https://ubuntu.com/security/CVE-2026-145930))
 - 2026-12-18 : divulgation de Dirty Wrap ([Developpez.com](https://linux.developpez.com/actu/390253/La-vulnerabilite-Dirty-Wrap-de-type-0-day-dans-le-module-TLS-kTLS-de-Linux-permet-une-elevation-de-privileges-sur-tous-les-noyaux-de-la-version-4-20-2018-a-la-version-7-4-rc6/))

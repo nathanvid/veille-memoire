@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [agents, assistants]
-maj: 2026-12-23
+maj: 2026-12-24
 ---
 # Agents proactifs
 
@@ -16,6 +16,7 @@ Assistants qui suivent un contexte dans la durée et prennent l'initiative, au l
 - MCP sert aussi à relier deux agents entre eux.
 
 ## Exemples et cas d'usage
+- « Dot » d'un employé d'OpenAI : point de cinq minutes chaque matin, brouillons de réponses envoyés par l'humain, créneaux d'agenda, surveillance de la CI.
 - Muse Network (Meta) : l'agent de chacun échange avec celui d'un proche pour comparer des agendas ou organiser un voyage.
 - Instinct interroge Alexa for Shopping via le Shopping MCP d'Amazon ; le paiement reste chez Amazon (États-Unis, iMessage et RCS).
 
@@ -23,9 +24,11 @@ Assistants qui suivent un contexte dans la durée et prennent l'initiative, au l
 Dessiner la frontière entre ce que l'agent décide et ce que le service valide.
 
 ## Liens
+- [[mode-persistant]]
 - [[derive-des-agents]]
 - [[gouvernance-agents]]
 
 ## Historique
+- 2026-12-24 : les « dots » d'OpenAI au quotidien ([Latent Space](https://latent.space/p/openai-agentic-modes/))
 - 2026-12-23 : Meta lance Muse Network, des agents Muse qui coopèrent entre contacts de confiance ([Engadget](https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/))
 - 2026-12-22 : Instinct autorisé à recommander des produits Amazon ([The Next Web](https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping))

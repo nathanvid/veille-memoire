@@ -1,6 +1,6 @@
 ---
 domaine: agentique
-maj: 2026-12-23
+maj: 2026-12-24
 ---
 # Agentique & IA
 
@@ -19,5 +19,7 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[gemini]]
 - [[hindsight]]
 - [[inference-locale]]
+- [[kimi]]
+- [[mode-persistant]]
 - [[openrouter]]
 - [[unity-ontology]]
