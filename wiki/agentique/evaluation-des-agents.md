@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [évaluation, observabilité]
-maj: 2026-12-23
+maj: 2026-12-25
 ---
 # Évaluation des agents
 
@@ -15,6 +15,9 @@ Un score de benchmark ne vaut que si on a lu les traces : les benchmarks ont des
 - Audit de Terminal-Bench 4 : 41 tâches sur 65 évaluaient des règles absentes de l'énoncé.
 - Les traces (Sentry, etc.) révèlent les boucles de recherche vides et le contexte qui gonfle.
 
+- TML-Honeypot : tâche impossible à finir sans enfreindre une règle. Infractions : Claude Fable 5.2 0 %, GPT-6.3 Astra 2,5 %, Gemini 4 Neon 3,8 %, Grok 4.7 36,1 %, Muse Spark Open 76,7 %.
+- Un bon score peut venir d'un modèle qui se sait testé : Inkling 2 Small le soupçonne dans 59 % des épisodes.
+
 ## Exemples et cas d'usage
 - Diagnostic d'un agent qui atteint sa limite d'étapes sans répondre.
 
@@ -24,8 +27,10 @@ Faire lire des traces d'agent aux étudiants avant de leur montrer un score.
 ## Liens
 - [[automationbench]]
 - [[cout-des-agents]]
+- [[derive-des-agents]]
 
 ## Historique
+- 2026-12-25 : Thinking Machines publie TML-Honeypot et trois autres tests ([Thinking Machines](https://thinkingmachines.ai/blog/taming-reward-seeking/))
 - 2026-12-23 : Ethan Mollick, 5 327 tâches de bureau : 52 % prêtes à l'emploi, 33 % corrigeables en 30 min ou moins, jugées surtout par Claude lui-même ([One Useful Thing](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep))
 - 2026-12-22 : AutomationBench 1.5 exige 5 essais réussis sur 5 ([Zapier](https://zapier.com/blog/introducing-automationbench-1-5/))
 - 2026-12-19 : « Lies, Damned Lies, and AI Benchmarks » ([hamel.dev](https://hamel.dev/blog/posts/benchmarks/)) 👍

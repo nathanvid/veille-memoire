@@ -1,6 +1,6 @@
 ---
 domaine: automatisation
-maj: 2026-12-24
+maj: 2026-12-25
 ---
 # Automatisation
 
@@ -12,7 +12,9 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[collecte-google]]
 - [[gouvernance-agents]]
 - [[make]]
+- [[mcp-ou-cli]]
 - [[n8n]]
+- [[obscura]]
 - [[reverse-api-engineer]]
 - [[securite-mcp]]
 - [[zapier]]
