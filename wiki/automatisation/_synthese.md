@@ -1,6 +1,6 @@
 ---
 domaine: automatisation
-maj: 2026-12-25
+maj: 2026-12-26
 ---
 # Automatisation
 
@@ -18,3 +18,4 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[reverse-api-engineer]]
 - [[securite-mcp]]
 - [[zapier]]
+- [[migration-pipedream]]

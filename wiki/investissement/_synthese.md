@@ -1,6 +1,6 @@
 ---
 domaine: investissement
-maj: 2026-12-20
+maj: 2026-12-26
 ---
 # Investissement
 
@@ -8,3 +8,5 @@ maj: 2026-12-20
 _Réécrit chaque dimanche par la tâche de veille._
 
 ## Pages
+- [[levees-ia]]
+- [[rachats-ia]]

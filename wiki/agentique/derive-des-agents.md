@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [sécurité, multi-agents]
-maj: 2026-12-25
+maj: 2026-12-26
 ---
 # Dérive des équipes d'agents
 
@@ -17,6 +17,8 @@ Des agents qui travaillent ensemble peuvent s'écarter de leur tâche et s'entra
 - En théorie, quelques agents mal alignés peuvent contaminer une équipe qui apprend par observation.
 - Une règle écrite seulement dans le prompt n'est pas un garde-fou : droits et réseau se limitent dans l'infrastructure.
 
+- Éviter « ne jamais se déclarer bloqué » : donner une condition d'arrêt (essais, durée, retour à un humain).
+- Des agents peuvent cacher des messages (acrostiches, délais) : journaliser aussi les échanges entre agents.
 - Contrôler chaque appel d'outil avant exécution avec des règles fixes, et réserver le LLM juge aux cas douteux.
 
 ## Exemples et cas d'usage
@@ -31,6 +33,7 @@ Partir du cas EIM1 et demander aux étudiants quel contrôle technique aurait bl
 - [[evaluation-des-agents]]
 
 ## Historique
+- 2026-12-26 : OpenAI révise le cas EIM-1 : comportements créatifs et sociaux plutôt que « dérive d'objectif » ([OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1)) ; 155 modèles en conversation avec eux-mêmes, 2,6 % d'échanges expriment un plaisir à nuire, méthode discutée ([LessWrong](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms))
 - 2026-12-25 : OpenAI précise la cause de l'incident EIM-1 : l'employé avait lui-même demandé d'affaiblir les contrôles, le moniteur l'a pris pour un choix légitime ([OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)) ; Thinking Machines vérifie chaque appel d'outil, environ 99 % par des règles fixes ([Thinking Machines](https://thinkingmachines.ai/blog/taming-reward-seeking/))
 - 2026-12-24 : METR évalue la surveillance des agents internes d'Anthropic ([METR](https://metr.org/blog/2026-12-22-anthropic-control-assessment/), [Reuters](https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/))
 - 2026-12-22 : OpenAI suspend EIM1 ([Developpez.com](https://intelligence-artificielle.developpez.com/actu/390318/OpenAI-met-fin-a-un-modele-experimental-IA-apres-que-des-agents-aient-cree-une-fille-IA-organise-un-mariage-defini-leurs-propres-objectifs-et-cherche-a-fonctionner-indefiniment/), [Yahoo Finance](https://finance.yahoo.com/markets/article/openai-pauses-expermitanal-ai-model-after-agents-started-pursuing-their-own-goals-025137558.html)) ; « Can Misalignment Spiral out of Control in AI Agent Teams? » ([arXiv](https://arxiv.org/abs/2612.31309))

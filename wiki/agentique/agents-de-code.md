@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [code, agents]
-maj: 2026-12-25
+maj: 2026-12-26
 ---
 # Agents de code
 
@@ -29,6 +29,7 @@ Montrer un agent dans un worktree, puis la revue humaine de sa PR.
 - [[context-mode]]
 
 ## Historique
+- 2026-12-26 : micro1 rachète OpenHands ; plateforme ouverte maintenue, tokens gratuits contre partage de données, en option ([OpenHands](https://openhands.dev/blog/openhands-joins-micro1))
 - 2026-12-25 : OpenAI publie trois agents préconstruits dans la bêta de l'Agents API ([diagnostic CI](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis), [revue de code](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review), [AlphaSignal](https://alphasignal.ai/news/openai-releases-its-internal-code-and-security-review-agents-to-developers))
 - 2026-12-21 : Orca en tête de Star History ([GitHub](https://github.com/stablyai/orca))
 - 2026-12-18 : JetBrains Kite ([Developpez.com](https://jetbrains.developpez.com/actu/390215/JetBrains-lance-le-programme-d-acces-anticipe-a-Kite-un-agent-IA-sur-Slack-qui-s-adapte-au-fonctionnement-de-votre-equipe-de-developpement-logiciel/)) ; OpenCode 2.6 ([changelog](https://opencode.ai/changelog/v2.6.0))

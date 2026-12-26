@@ -1,6 +1,6 @@
 ---
 domaine: agentique
-maj: 2026-12-24
+maj: 2026-12-26
 ---
 # Agentique & IA
 
@@ -23,3 +23,5 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[mode-persistant]]
 - [[openrouter]]
 - [[unity-ontology]]
+- [[freefall]]
+- [[hunyuan]]
