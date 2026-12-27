@@ -28,6 +28,7 @@ Mon outil du quotidien : je suis ses nouveautés, pas les bases.
 - Assistant réservé aux plans payants en self-hosted.
 
 ## Liens
+- [[nod]]
 - [[automationbench]]
 - [[make]]
 - [[hindsight]]

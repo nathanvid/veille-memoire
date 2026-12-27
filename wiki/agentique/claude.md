@@ -4,7 +4,7 @@ domaine: agentique
 statut: à explorer
 tags: [modèles, API]
 site: https://platform.claude.com/docs
-maj: 2026-12-25
+maj: 2026-12-27
 ---
 # Claude (modèles et API)
 
@@ -15,6 +15,9 @@ Les modèles d'Anthropic, utilisés via l'API, OpenRouter ou Claude Code. Cette 
 Mon modèle principal : un changement d'API ou de coût par tâche touche directement mes workflows.
 
 ## Points clés
+- Consignes d'Opus 5.6 : trier régulièrement les règles, lui demander s'il suit trop strictement une contrainte citée en passant. Interdits stricts dans des hooks ou du code, pas dans CLAUDE.md. `/doctor prompt-audit` repère les vieilles consignes.
+- Tests : ceux des fichiers modifiés une fois, puis la suite complète une seule fois. Une cible de temps accélère les longues tâches, mais le modèle peut en abandonner certaines.
+- Effort `medium` : 57,6 pour 1,64 $ par tâche, contre 59,8 pour 10,92 $ en `max` (Coding Agent Index).
 - Opus 5.6 : 4 $ / 20 $ par million de tokens ; Sonnet 5.6 : 2 $ / 10 $ (prix inchangés).
 - Le réglage qui compte est l'effort : Opus 5.6 « low » obtient 59 sur l'indice Artificial Analysis pour 1,42 $ par tâche.
 - Migration vers Opus 5.6 : thinking toujours actif (le désactiver renvoie une erreur 400), effort par défaut `medium`, tokens de réflexion comptés dans `max_tokens`.
@@ -36,5 +39,6 @@ Mon modèle principal : un changement d'API ou de coût par tâche touche direct
 - [[automationbench]]
 
 ## Historique
+- 2026-12-27 : Sholto Douglas (Anthropic) juge la 5.6 trop attachée aux règles ([Simon Willison](https://simonwillison.net/2026/Dec/26/sholto-douglas/)) ; guide de prompt d'Anthropic ([The Decoder](https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/)) ; réglages testés ([Vanja Petreski](https://vanja.io/opus-5-6-tuning/))
 - 2026-12-25 : messagerie entre projets en bêta depuis le 22/12, Pro, Max et Ultra ([Unite.AI](https://www.unite.ai/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta/))
 - 2026-12-22 : sortie d'Opus 5.6 et Sonnet 5.6 ([Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [guide de migration](https://platform.claude.com/docs/en/models/opus-5-6/migration-guide.md), [Latent Space](https://latent.space/p/ainews-claude-opus-sonnet-5-6/))
