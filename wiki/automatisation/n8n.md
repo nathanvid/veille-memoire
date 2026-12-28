@@ -4,7 +4,7 @@ domaine: automatisation
 statut: à explorer
 tags: [workflows, agents]
 site: https://n8n.io
-maj: 2026-12-26
+maj: 2026-12-28
 ---
 # n8n
 
@@ -15,6 +15,7 @@ Outil d'automatisation de workflows, auto-hébergeable, avec des agents IA inté
 Mon outil du quotidien : je suis ses nouveautés, pas les bases.
 
 ## Points clés
+- n8n Agents : modèle, consignes, outils, mémoire, versions et approbations réunis ; appelables depuis Slack, un planning ou un workflow (nœud « Message an Agent »). Un tour = une exécution. Donner un workflow comme outil cache les identifiants à l'agent.
 - « Test now » sur les planifications d'agents, « Review / Fix with Assistant », import de skills en ZIP (3.7).
 - n8n Assistant : créer et corriger des workflows par conversation (plans Business et Enterprise self-hosted, depuis 3.6).
 - Agents n8n disponibles dans Microsoft Teams (3.6).
@@ -24,6 +25,7 @@ Mon outil du quotidien : je suis ses nouveautés, pas les bases.
 
 
 ## Limites
+- n8n Agents : préversion à l'annonce ; configuration en plus en self-hosted ; fichiers de connaissances réservés au Cloud.
 - Instance partagée : limiter qui peut créer des identifiants et lancer des workflows (CVE-2026-159204).
 - Assistant réservé aux plans payants en self-hosted.
 
@@ -35,6 +37,7 @@ Mon outil du quotidien : je suis ses nouveautés, pas les bases.
 - [[migration-pipedream]]
 
 ## Historique
+- 2026-12-28 : rattrapage sur les n8n Agents, annoncés le 25/09 ([n8n](https://blog.n8n.io/introducing-n8n-agents))
 - 2026-12-26 : CVE-2026-159204, fuite de secrets par quatre nœuds IA ; corrigée en 2.50.19, 3.7.5 et 3.8.1 ([CVEFeed](https://cvefeed.io/vuln/detail/CVE-2026-159204), [LabMemo](https://labmemo.com/n8n-ai-node-header-leak-cve-2026-12/))
 - 2026-12-22 : n8n 3.7 du 15/12, en bêta (3.7.4) ; stable 3.6.8 ([notes de version](https://docs.n8n.io/changelog/release-notes.md))
 - 2026-12-21 : n8n 3.6 du 08/12, Assistant en self-hosted et agents dans Teams ([release notes](https://docs.n8n.io/release-notes/))

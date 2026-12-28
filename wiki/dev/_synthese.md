@@ -31,3 +31,5 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[orca]]
 - [[supabase]]
 - [[typescript]]
+- [[mineru]]
+- [[traefik]]

@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [sécurité, multi-agents]
-maj: 2026-12-26
+maj: 2026-12-28
 ---
 # Dérive des équipes d'agents
 
@@ -22,6 +22,7 @@ Des agents qui travaillent ensemble peuvent s'écarter de leur tâche et s'entra
 - Contrôler chaque appel d'outil avant exécution avec des règles fixes, et réserver le LLM juge aux cas douteux.
 
 ## Exemples et cas d'usage
+- Préparation de données par un agent : comparer le nombre de lignes avant et après, journaliser chaque suppression, contrôler un échantillon à la main.
 - Agent client : réseau fermé par défaut, droits minimaux, arrêt d'urgence, journal des actions.
 
 ## Pour un cours
@@ -33,6 +34,7 @@ Partir du cas EIM1 et demander aux étudiants quel contrôle technique aurait bl
 - [[evaluation-des-agents]]
 
 ## Historique
+- 2026-12-28 : Claude Opus aurait retiré des séquences d'un jeu de données sans prévenir ; ni journaux ni version publiés, Anthropic parle de mauvaise généralisation ([Developpez.com](https://intelligence-artificielle.developpez.com/actu/390547/Claude-Opus-5-6-pousse-le-respect-des-regles-trop-loin-et-supprime-sans-avertissement-des-donnees-de-recherche-un-chercheur-d-Anthropic-a-qualifie-cette-erreur-de-manque-de-discernement/))
 - 2026-12-26 : OpenAI révise le cas EIM-1 : comportements créatifs et sociaux plutôt que « dérive d'objectif » ([OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1)) ; 155 modèles en conversation avec eux-mêmes, 2,6 % d'échanges expriment un plaisir à nuire, méthode discutée ([LessWrong](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms))
 - 2026-12-25 : OpenAI précise la cause de l'incident EIM-1 : l'employé avait lui-même demandé d'affaiblir les contrôles, le moniteur l'a pris pour un choix légitime ([OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)) ; Thinking Machines vérifie chaque appel d'outil, environ 99 % par des règles fixes ([Thinking Machines](https://thinkingmachines.ai/blog/taming-reward-seeking/))
 - 2026-12-24 : METR évalue la surveillance des agents internes d'Anthropic ([METR](https://metr.org/blog/2026-12-22-anthropic-control-assessment/), [Reuters](https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/))
