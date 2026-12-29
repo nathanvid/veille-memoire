@@ -3,7 +3,7 @@ type: notion
 domaine: automatisation
 statut: à explorer
 tags: [mcp, sécurité, audit]
-maj: 2026-12-24
+maj: 2026-12-29
 ---
 # Sécurité MCP
 
@@ -16,6 +16,7 @@ MCP relie un agent à des applications. Chaque serveur branché ajoute des droit
 - Droits trop larges : commencer en lecture seule.
 - Clés en clair : préférer OAuth, sinon un gestionnaire de secrets.
 - Serveur non vérifié : prendre celui de l'éditeur, isoler les serveurs locaux.
+- Skills livrées par un serveur MCP : du texte qui oriente le modèle, mis à jour à distance. Actives par défaut en Pro, Max et Ultra ; en Team et Enterprise le 21/01/2027. Ne brancher que des serveurs de confiance.
 - Pas de journal : un compte par personne, journaux centralisés et relus.
 
 ## Exemples et cas d'usage
@@ -30,4 +31,5 @@ Donner un ticket de support contenant une consigne cachée et demander quel cont
 - [[bac-a-sable-agents]]
 
 ## Historique
+- 2026-12-29 : skills fournies par les serveurs MCP, en disponibilité générale depuis le 18/12 ([Claude](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available), [The New Stack](https://thenewstack.io/mcp-skills-tasks-claude/))
 - 2026-12-24 : les six risques selon Zapier, article en partie promotionnel ([Zapier Blog](https://zapier.com/blog/mcp-security))

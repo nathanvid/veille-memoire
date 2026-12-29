@@ -40,3 +40,4 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[unity-ontology]]
 - [[freefall]]
 - [[hunyuan]]
+- [[openclaw]]

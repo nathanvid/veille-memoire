@@ -4,7 +4,7 @@ domaine: automatisation
 statut: à explorer
 tags: [workflows, agents]
 site: https://n8n.io
-maj: 2026-12-28
+maj: 2026-12-29
 ---
 # n8n
 
@@ -35,8 +35,10 @@ Mon outil du quotidien : je suis ses nouveautés, pas les bases.
 - [[make]]
 - [[hindsight]]
 - [[migration-pipedream]]
+- [[migration-n8n-3]]
 
 ## Historique
+- 2026-12-29 : rattrapage sur n8n 3, stable depuis le 01/12 ; fin de la 1.x repoussée au 31/01/2027 ([n8n](https://blog.n8n.io/n8n-v3-is-here/))
 - 2026-12-28 : rattrapage sur les n8n Agents, annoncés le 25/09 ([n8n](https://blog.n8n.io/introducing-n8n-agents))
 - 2026-12-26 : CVE-2026-159204, fuite de secrets par quatre nœuds IA ; corrigée en 2.50.19, 3.7.5 et 3.8.1 ([CVEFeed](https://cvefeed.io/vuln/detail/CVE-2026-159204), [LabMemo](https://labmemo.com/n8n-ai-node-header-leak-cve-2026-12/))
 - 2026-12-22 : n8n 3.7 du 15/12, en bêta (3.7.4) ; stable 3.6.8 ([notes de version](https://docs.n8n.io/changelog/release-notes.md))

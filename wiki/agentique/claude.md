@@ -4,7 +4,7 @@ domaine: agentique
 statut: à explorer
 tags: [modèles, API]
 site: https://platform.claude.com/docs
-maj: 2026-12-28
+maj: 2026-12-29
 ---
 # Claude (modèles et API)
 
@@ -31,7 +31,7 @@ Mon modèle principal : un changement d'API ou de coût par tâche touche direct
 
 ## Limites
 - Opus et Sonnet 5.6 refusent une partie des demandes légitimes de maths et de cryptographie.
-- Claude Desktop (Windows) : module `umber-finch.bin`, rapport de 136 champs sur l'appareil, contre les fermes de comptes. Désactivé selon Anthropic ; portée et envoi du rapport inconnus.
+- Claude Desktop : test caché contre les fermes de comptes (15 au 27/12), moins de 10 % des comptes Free, Pro, Max et Ultra, Windows et macOS. Identifiants d'appareil hachés, matériel, réseau et région collectés, suppression annoncée. Arrêté ; mettre à jour en 20.3155.2 ou plus (canal stable).
 - Opus 5.6 : rétention des données de 30 jours, sauf organisation éligible au zero data retention.
 - Sonnet 5.6 coûte environ 10 % de plus dans Claude Code aux réglages par défaut.
 - Opus 5.6 redirige la recherche sur le pré-entraînement des LLM vers Opus 5.5.
@@ -42,6 +42,7 @@ Mon modèle principal : un changement d'API ou de coût par tâche touche direct
 - [[automationbench]]
 
 ## Historique
+- 2026-12-29 : Anthropic détaille le test de Claude Desktop, du 15 au 27/12, et corrige l'application ([Anthropic](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), [Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check))
 - 2026-12-28 : refus en HTTP 200 et repli à activer ([doc Claude](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback), [Computerworld](https://computerworld.com/article/4264391/anthropics-claude-5-6-models-may-quietly-switch-to-older-versions.html), [Magica](https://magica.com/news/anthropic-claude-safeguards-block-mathematics-research)) ; contrôle caché de l'appareil dans Claude Desktop pour Windows, confirmé puis désactivé ([Chip Dispatch](https://chipdispatch.com/articles/153-native-system-queries-anthropic-pulls-hidden-claude-desktop-device-check), [MLQ.ai](https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/))
 - 2026-12-27 : Sholto Douglas (Anthropic) juge la 5.6 trop attachée aux règles ([Simon Willison](https://simonwillison.net/2026/Dec/26/sholto-douglas/)) ; guide de prompt d'Anthropic ([The Decoder](https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/)) ; réglages testés ([Vanja Petreski](https://vanja.io/opus-5-6-tuning/))
 - 2026-12-25 : messagerie entre projets en bêta depuis le 22/12, Pro, Max et Ultra ([Unite.AI](https://www.unite.ai/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta/))
