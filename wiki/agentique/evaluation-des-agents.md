@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [évaluation, observabilité]
-maj: 2026-12-27
+maj: 2026-12-30
 ---
 # Évaluation des agents
 
@@ -11,6 +11,7 @@ maj: 2026-12-27
 Un score de benchmark ne vaut que si on a lu les traces : les benchmarks ont des bugs, et les agents échouent de façon visible dans leurs traces.
 
 ## Ce qu'il faut retenir
+- Un vérificateur doit renvoyer la valeur recalculée : 33 erreurs de chiffres corrigées sur 35, 35 avec un diagnostic, 0 avec un simple signalement (12 rapports, un seul agent basé sur Qwen).
 - Sondes d'activation (Goodfire) : relancer Kimi K3 depuis un moment signalé mène à une tentative de triche dans 28,6 % des cas, contre 1,1 % pour les témoins. Poids du modèle nécessaires ; mesures faites par le vendeur ; résultat moins bon qu'un juge du raisonnement sur GLM 5.2.
 - Principe réutilisable : filtre peu coûteux sur tout, LLM juge sur les cas douteux (−90 % de coût de surveillance pour environ −1 % de précision sur Kimi K3).
 - Un modèle qui note le travail d'une copie de lui-même est un juge fragile : croiser avec d'autres modèles et un échantillon relu par un humain.
@@ -32,6 +33,8 @@ Faire lire des traces d'agent aux étudiants avant de leur montrer un score.
 - [[derive-des-agents]]
 
 ## Historique
+- 2026-12-30 : raven-1, un juge de traces à bas coût ([LangChain](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)), voir [[raven-1]]
+- 2026-12-30 : « From Flags to Fixes », ce qu'un vérificateur doit dire à un agent ([arXiv](https://arxiv.org/abs/2612.40515))
 - 2026-12-27 : entretien avec le CTO de Goodfire sur les sondes d'activation ([Latent Space](https://latent.space/p/goodfire-2/)) ; étude du 17/09 ([Goodfire](https://www.goodfire.com/research/reward-hacking-activation-monitors))
 - 2026-12-25 : Thinking Machines publie TML-Honeypot et trois autres tests ([Thinking Machines](https://thinkingmachines.ai/blog/taming-reward-seeking/))
 - 2026-12-23 : Ethan Mollick, 5 327 tâches de bureau : 52 % prêtes à l'emploi, 33 % corrigeables en 30 min ou moins, jugées surtout par Claude lui-même ([One Useful Thing](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep))

@@ -41,3 +41,4 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[freefall]]
 - [[hunyuan]]
 - [[openclaw]]
+- [[raven-1]]

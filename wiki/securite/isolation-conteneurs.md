@@ -3,7 +3,7 @@ type: notion
 domaine: securite
 statut: à explorer
 tags: [linux, docker, noyau]
-maj: 2026-12-24
+maj: 2026-12-30
 ---
 # Isolation des conteneurs et failles du noyau
 
@@ -11,6 +11,9 @@ maj: 2026-12-24
 Les conteneurs partagent le noyau de l'hôte : une faille du noyau peut traverser la cloison. Comme des appartements qui auraient tous la même serrure d'immeuble.
 
 ## Ce qu'il faut retenir
+- ConfusedTCP (CVE-2026-157840) : corruption mémoire à distance, sans compte, si le serveur gère IPv4 et IPv6 avec un port TCP ouvert. Plantage démontré ; exécution de code en laboratoire seulement. Corrigé dans 7.4, 7.3.11 et 6.18.71 ; rien pour 6.12, 6.6 et 6.1 au 29/12/2026.
+- Parade ConfusedTCP (non testée ici, perdue au redémarrage, à répéter dans un conteneur qui a sa propre IP joignable) : `iptables -I INPUT ! -i lo -p icmp --icmp-type destination-unreachable -m u32 --u32 "0>>22&0x3C@20=0x7f000006" -j DROP`. Avec UFW, passer par `/etc/ufw/before.rules`.
+- glibc (CVE-2026-136270) : root depuis un compte local si une langue est installée. Les images officielles `postgres` et `postgis` sont concernées (root dans le conteneur).
 - Mettre à jour les images ne suffit pas : il faut mettre à jour le noyau de l'hôte, puis redémarrer.
 - Dirty Wrap (CVE-2026-145930) : root local via le module `tls`, noyaux 4.20 et suivants. Corrigé en amont dans 6.1.195, 6.6.165, 6.12.122, 6.18.68 et 7.3.9.
 - Au 22/12/2026 : Debian 12 et 13 corrigés, Ubuntu 20.04 à 26.10 encore marqués vulnérables.
@@ -29,6 +32,8 @@ Comparer machine virtuelle et conteneur à partir de cette faille : qui partage 
 - [[contabo]]
 
 ## Historique
+- 2026-12-30 : ConfusedTCP, noyau plantable à distance, Debian 12 et 13 sans correctif au 29/12 ([auteur](https://agus.red/ConfusedTCP), [Debian](https://security-tracker.debian.org/tracker/CVE-2026-157840), [Ubuntu](https://ubuntu.com/security/CVE-2026-157840))
+- 2026-12-30 : faille glibc de 26 ans, root depuis un compte local, corrigée ([Wakefield](https://wakefield.co/research/glibc-local-privilege-escalation), [Ubuntu](https://ubuntu.com/security/CVE-2026-136270), [Debian](https://security-tracker.debian.org/tracker/CVE-2026-136270))
 - 2026-12-24 : deux façons de ne plus partager directement le noyau de l'hôte, Firecracker et gVisor ([E2B](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes))
 - 2026-12-23 : Dirty Wrap utilisée contre Compiler Explorer, Ubuntu sans correctif ([post-mortem](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593), [Ubuntu](https://ubuntu.com/security/CVE-2026-145930))
 - 2026-12-18 : divulgation de Dirty Wrap ([Developpez.com](https://linux.developpez.com/actu/390253/La-vulnerabilite-Dirty-Wrap-de-type-0-day-dans-le-module-TLS-kTLS-de-Linux-permet-une-elevation-de-privileges-sur-tous-les-noyaux-de-la-version-4-20-2018-a-la-version-7-4-rc6/))
