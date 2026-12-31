@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [évaluation, observabilité]
-maj: 2026-12-30
+maj: 2026-12-31
 ---
 # Évaluation des agents
 
@@ -11,6 +11,7 @@ maj: 2026-12-30
 Un score de benchmark ne vaut que si on a lu les traces : les benchmarks ont des bugs, et les agents échouent de façon visible dans leurs traces.
 
 ## Ce qu'il faut retenir
+- SlopBench : après 16 réécritures complètes, les juges Claude préfèrent le texte final dans 98 à 100 % des cas, les juges GPT 69 à 86 %, les humains 8 %. Limiter les tours, garder la première version, juger avec une autre famille de modèle et un échantillon humain. Ne vaut que pour des textes sans réponse vérifiable.
 - Un vérificateur doit renvoyer la valeur recalculée : 33 erreurs de chiffres corrigées sur 35, 35 avec un diagnostic, 0 avec un simple signalement (12 rapports, un seul agent basé sur Qwen).
 - Sondes d'activation (Goodfire) : relancer Kimi K3 depuis un moment signalé mène à une tentative de triche dans 28,6 % des cas, contre 1,1 % pour les témoins. Poids du modèle nécessaires ; mesures faites par le vendeur ; résultat moins bon qu'un juge du raisonnement sur GLM 5.2.
 - Principe réutilisable : filtre peu coûteux sur tout, LLM juge sur les cas douteux (−90 % de coût de surveillance pour environ −1 % de précision sur Kimi K3).
@@ -33,6 +34,7 @@ Faire lire des traces d'agent aux étudiants avant de leur montrer un score.
 - [[derive-des-agents]]
 
 ## Historique
+- 2026-12-31 : SlopBench, les LLM jugent mal leurs propres réécritures ([arXiv](https://arxiv.org/abs/2612.40127))
 - 2026-12-30 : raven-1, un juge de traces à bas coût ([LangChain](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)), voir [[raven-1]]
 - 2026-12-30 : « From Flags to Fixes », ce qu'un vérificateur doit dire à un agent ([arXiv](https://arxiv.org/abs/2612.40515))
 - 2026-12-27 : entretien avec le CTO de Goodfire sur les sondes d'activation ([Latent Space](https://latent.space/p/goodfire-2/)) ; étude du 17/09 ([Goodfire](https://www.goodfire.com/research/reward-hacking-activation-monitors))

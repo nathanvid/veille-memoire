@@ -33,3 +33,6 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[typescript]]
 - [[mineru]]
 - [[traefik]]
+- [[openssh]]
+- [[osv-scanner]]
+- [[sauvegarde-sqlite]]
