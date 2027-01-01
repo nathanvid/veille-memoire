@@ -24,3 +24,6 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[chatgpt-for-marketing]]
 - [[linkedin]]
 - [[visibilite-ia]]
+- [[marche-ia-pme]]
+- [[ia-souveraine]]
+- [[agents-de-recouvrement]]

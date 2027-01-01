@@ -3,7 +3,7 @@ type: notion
 domaine: securite
 statut: à explorer
 tags: [linux, docker, noyau]
-maj: 2026-12-31
+maj: 2027-01-01
 ---
 # Isolation des conteneurs et failles du noyau
 
@@ -33,6 +33,7 @@ Comparer machine virtuelle et conteneur à partir de cette faille : qui partage 
 - [[osv-scanner]]
 
 ## Historique
+- 2027-01-01 : ConfusedTCP, Ubuntu 26.04 et 26.10 ont un correctif en préparation (7.0.0-62.62 et 7.3.0-28.28) ; 22.04 et 24.04 vulnérables sans version annoncée, page du 31/12 ([Ubuntu](https://ubuntu.com/security/CVE-2026-157840))
 - 2026-12-31 : ConfusedTCP corrigée sur Debian 13 (DSA-6739-1) et Debian 12 (DLA-5019-1) ; Ubuntu encore à évaluer, page du 29/12 ([Debian](https://security-tracker.debian.org/tracker/CVE-2026-157840), [Ubuntu](https://ubuntu.com/security/CVE-2026-157840))
 - 2026-12-30 : ConfusedTCP, noyau plantable à distance, Debian 12 et 13 sans correctif au 29/12 ([auteur](https://agus.red/ConfusedTCP), [Debian](https://security-tracker.debian.org/tracker/CVE-2026-157840), [Ubuntu](https://ubuntu.com/security/CVE-2026-157840))
 - 2026-12-30 : faille glibc de 26 ans, root depuis un compte local, corrigée ([Wakefield](https://wakefield.co/research/glibc-local-privilege-escalation), [Ubuntu](https://ubuntu.com/security/CVE-2026-136270), [Debian](https://security-tracker.debian.org/tracker/CVE-2026-136270))

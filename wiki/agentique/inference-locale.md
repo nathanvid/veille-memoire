@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [local, llm, open-weights]
-maj: 2026-12-27
+maj: 2027-01-01
 ---
 # Inférence locale
 
@@ -28,6 +28,7 @@ Démo : même prompt sur un modèle local et une API, comparer latence et coût.
 - [[cout-des-agents]]
 
 ## Historique
+- 2027-01-01 : River-1-Base, poids ouverts, 2 660 Md de paramètres dont 52,8 Md actifs, environ 5,3 To : hors de portée en local ; attendre une version ajustée par API ([Simon Willison](https://simonwillison.net/2026/Dec/31/grok-5-river-1/), [River](https://river.ai/river-1-base))
 - 2026-12-27 : Epoch AI mesure le retard des petits modèles ouverts sur la pointe ([Epoch AI](https://epoch.ai/data-insights/laptop-open-models-eci-gap))
 - 2026-12-19 : chonk.cpp ([GitHub](https://github.com/V3sr/chonk.cpp)) 👍, Gemma 4 + LiteRT ([Google](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)) 👍, Muse Glimmer 1.5 ([Meta](https://dev.meta.ai/models/muse-glimmer)) 👍
 - 2026-12-18 : Mistral 5 Nano et Flash, MoE ouverts ([Mistral AI](https://mistral.ai/news/mistral-5/))

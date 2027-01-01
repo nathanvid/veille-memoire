@@ -4,7 +4,7 @@ domaine: automatisation
 statut: à explorer
 tags: [workflows, agents]
 site: https://n8n.io
-maj: 2026-12-31
+maj: 2027-01-01
 ---
 # n8n
 
@@ -32,6 +32,7 @@ Mon outil du quotidien : je suis ses nouveautés, pas les bases.
 
 ## Liens
 - [[nod]]
+- [[hatchet]]
 - [[automationbench]]
 - [[make]]
 - [[hindsight]]
@@ -39,6 +40,7 @@ Mon outil du quotidien : je suis ses nouveautés, pas les bases.
 - [[migration-n8n-3]]
 
 ## Historique
+- 2027-01-01 : n8n 3.7.9 (stable, 31/12), correctif des exécutions dont les données manquent ([GitHub](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.9))
 - 2026-12-31 : n8n 3.8.4 (préversion du 30/12), deux changements mineurs de l'Assistant ([GitHub](https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4))
 - 2026-12-30 : n8n 3.8.0 (bêta, 22/12), réveils d'agents et versions de serveurs MCP ([PR 48437](https://github.com/n8n-io/n8n/pull/48437))
 - 2026-12-30 : sept avis de sécurité du 23/12, dont trois exécutions de code par un membre ; corrigés en 1.123.112, 2.50.19, 3.7.5 et 3.8.1 ([n8n](https://community.n8n.io/t/security-update-23-december-2026/339735))
