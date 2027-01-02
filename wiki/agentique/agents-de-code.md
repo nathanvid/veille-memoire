@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [code, agents]
-maj: 2026-12-31
+maj: 2027-01-02
 ---
 # Agents de code
 
@@ -11,6 +11,7 @@ maj: 2026-12-31
 Agents qui lisent, modifient et livrent du code (Claude Code, Codex, OpenCode…), de plus en plus orchestrés en parallèle.
 
 ## Ce qu'il faut retenir
+- Boucle d'agent Codex gérée par AWS (préversion) : modèle et sessions chez Bedrock, commandes dans un environnement à soi, accès par rôles IAM. Pas de frais propres pendant la préversion. Sessions jamais supprimées automatiquement ; certaines régions seulement.
 - Appel d'outil interrompu : l'action a pu aboutir. Enregistrer l'appel avant de le lancer, le garder à la reprise et afficher « résultat inconnu, vérifie avant de relancer ». Actions répétées : 11 sur 314 au lieu de 203 sur 315. Pour un service distant, ajouter une clé d'idempotence et une requête de statut.
 - Le frein devient le temps de vérification : tests rapides, build simple et scripts entretenus, pour que le projet reste modifiable sans agent.
 - La tendance : plusieurs agents en parallèle, chacun isolé dans un worktree.
@@ -31,6 +32,7 @@ Montrer un agent dans un worktree, puis la revue humaine de sa PR.
 - [[context-mode]]
 
 ## Historique
+- 2027-01-02 : Bedrock Managed Agents for OpenAI en préversion depuis le 28/12 ([AWS](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/))
 - 2026-12-31 : étude HarnessCheck, 144 situations sur 226 mal rapportées par 15 outils ([arXiv](https://arxiv.org/abs/2612.46686), [Latent Space](https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/))
 - 2026-12-28 : Armin Ronacher : le goulot est la vérification, plus l'écriture ([billet](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/))
 - 2026-12-26 : micro1 rachète OpenHands ; plateforme ouverte maintenue, tokens gratuits contre partage de données, en option ([OpenHands](https://openhands.dev/blog/openhands-joins-micro1))

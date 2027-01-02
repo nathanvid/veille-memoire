@@ -3,7 +3,7 @@ type: notion
 domaine: agentique
 statut: à explorer
 tags: [évaluation, observabilité]
-maj: 2026-12-31
+maj: 2027-01-02
 ---
 # Évaluation des agents
 
@@ -29,11 +29,13 @@ Un score de benchmark ne vaut que si on a lu les traces : les benchmarks ont des
 Faire lire des traces d'agent aux étudiants avant de leur montrer un score.
 
 ## Liens
+- [[skillevaluator]]
 - [[automationbench]]
 - [[cout-des-agents]]
 - [[derive-des-agents]]
 
 ## Historique
+- 2027-01-02 : SkillEvaluator, comparer un agent avec et sans une skill, voir [[skillevaluator]] ([GitHub](https://github.com/NVIDIA/SkillEvaluator))
 - 2026-12-31 : SlopBench, les LLM jugent mal leurs propres réécritures ([arXiv](https://arxiv.org/abs/2612.40127))
 - 2026-12-30 : raven-1, un juge de traces à bas coût ([LangChain](https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories)), voir [[raven-1]]
 - 2026-12-30 : « From Flags to Fixes », ce qu'un vérificateur doit dire à un agent ([arXiv](https://arxiv.org/abs/2612.40515))

@@ -37,3 +37,5 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[nod]]
 - [[migration-n8n-3]]
 - [[hatchet]]
+- [[libredesk]]
+- [[dont-be-michael]]

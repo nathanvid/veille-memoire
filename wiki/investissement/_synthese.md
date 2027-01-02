@@ -23,3 +23,4 @@ _Réécrit chaque dimanche par la tâche de veille._
 ## Pages
 - [[levees-ia]]
 - [[rachats-ia]]
+- [[finances-des-labos]]

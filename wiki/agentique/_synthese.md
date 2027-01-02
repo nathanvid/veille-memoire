@@ -43,3 +43,4 @@ _Réécrit chaque dimanche par la tâche de veille._
 - [[openclaw]]
 - [[raven-1]]
 - [[decouverte-de-ressources]]
+- [[skillevaluator]]
